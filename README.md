@@ -3,8 +3,7 @@
 
 My projects:
 - [Inverse text normalization indic](https://github.com/Vishnu373/inverse-text-normalization-indic) - Spoken number words converted into digits for Indian language (currently supports Malayalam language only). Feel free to contribute to this project.
-- ASmart Medical Scribe (private repo, current) - On-device, AI transcription and SOAPR note generation for clinics.
-- Nisbah Learning (private repo, dropped) - An educational marketplace for student and teachers for learning religious subjects. | status: system design doc complete.
+- [Nisbah Learning](https://github.com/Vishnu373/nisbah-learning) - An educational marketplace for student and teachers for learning religious subjects. | status: system design doc complete. Product is paused as the co-founder decided to do it later.
 - [LabelIQ](https://github.com/kamalbluora-ai/Label-IQ-experiments)  - AI food compliance based on Canadian food standards (CFIA).
 - [Student registration system](https://github.com/sc4k-gh/student-registration-coop) - System design and mentor.
 - [News Analyzer](https://github.com/Vishnu373/news-analyzer) - Fetch news by a managed LLM API and validation by open source LLMs.
@@ -49,6 +48,5 @@ Notes:
 
 Reach out:
 - [LinkedIn](https://www.linkedin.com/in/vishnu-vinay-2023-lin)
-- [Twitter](https://x.com/Vishnu_99_23)
 - [Mail](mailto:vishnu1999w@gmail.com)
 
