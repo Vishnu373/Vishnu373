@@ -14,7 +14,7 @@ My projects:
 
 Notes:
 - [Rust cheatsheet](https://github.com/Vishnu373/rust-cheatsheet)
-
+- [System design cheetsheet](https://github.com/Vishnu373/system-design-notes)
 ## 🛠 Tech Stack
 
 ### 💻 Languages & Frameworks
